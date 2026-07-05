@@ -32,7 +32,7 @@ jobs:
 
       - name: Cache MetroPT-3 dataset
         id: cache-data
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: data/MetroPT3.csv
           key: metropt3-uci-791-v1
